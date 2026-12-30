@@ -17,8 +17,10 @@ h2{
     text-decoration: underline;
 }
 div{
-    height:250px;
-    width:450px;
+    height:40%;
+    max-height:300px;
+    width:90%;
+    max-width:600px;
     border-width:10px;
     border-style:solid;
     border-color:rgb(214, 14, 214);
